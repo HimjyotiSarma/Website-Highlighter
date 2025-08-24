@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Website Highlight Saver",
+  "description": "Highlight text on any page, save locally, view & delete from popup. Optional AI summary.",
+  "version": "1.0.0",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_title": "Highlights",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "css": ["contentStyles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/10507204.png",
+    "32": "icons/10507204.png",
+    "48": "icons/10507204.png",
+    "128": "icons/10507204.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["contentStyles.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

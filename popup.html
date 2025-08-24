@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Website Highlights</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Website Highlights</h1>
+      <button id="refresh" title="Refresh">↻</button>
+    </header>
+
+    <section class="controls">
+      <label>OpenAI API Key (optional)</label>
+      <input id="apiKey" type="password" placeholder="sk-..." />
+      <button id="summarize">Summarize</button>
+    </section>
+
+    <div id="list"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
